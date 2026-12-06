@@ -12,7 +12,7 @@ app.get("/", (req, res) => {
     res.sendFile(path.join(__dirname, "views", "index.html"));
 });
 app.get("/chemistry", (req, res) => {
-  res.sendFile(path.join(__dirname, "views", "Chemistry.html"));
+  res.sendFile(path.join(__dirname, "views", "chemistry.html"));
 });
 // Start the server
 app.listen(PORT, () => {
