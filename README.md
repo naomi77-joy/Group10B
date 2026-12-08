@@ -32,3 +32,8 @@ The app does not require a backend, paid service, or external 3D assets. Experim
 Choose a class or browse the experiment library, open an experiment guide, and enter the virtual lab. Drag the scene to orbit, scroll to zoom, and drag equipment to move it. Use the experiment controls to change the model, record an observation, reveal the result, and complete the quiz. The dashboard shows progress saved on the current device.
 
 3D biology models are simplified educational representations. They are intended to explain concepts and do not replace supervised laboratory practice or safety guidance.
+# Group10B
+Community Project
+
+### Live Chemistry Virtual Lab
+Open the interactive 3D lab here: https://chemistry-virtual-lab-group10b.onrender.com/chemistry
