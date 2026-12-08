@@ -2,6 +2,10 @@
 
 A free, browser-based biology lab for Classes 8, 9 and 10. Students can explore 22 guided experiments, interact with procedural Three.js models, take short quizzes, and save progress in the browser.
 
+Try the live site: <https://naomi77-joy.github.io/Group10B/>.
+
+The repository is public, and GitHub Actions deploys the site to GitHub Pages when changes are pushed to `main`.
+
 ## Run in Visual Studio Code
 
 1. Open this folder in VS Code.
