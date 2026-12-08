@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
+  base: '/Group10B/',
   build: {
     rollupOptions: {
       output: {
