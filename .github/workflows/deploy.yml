@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - main
-      - Biology-lab
   workflow_dispatch:
 
 permissions:
