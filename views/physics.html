@@ -1,34 +1,200 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Physics Virtual Lab</title>
-    <link rel="stylesheet" href="/css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Virtual Physics Laboratory</title>
+
+<link rel="stylesheet" href="/css/physics.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
 </head>
-<body>
 
-<div class="container">
+<body class="physics-page">
 
-    <h1>Virtual Science Lab</h1>
+<div class="particles"></div>
 
-    <h2>Physics</h2>
+<header class="hero">
 
-    <p>Welcome to the Physics Virtual Lab. Select your class to perform virtual experiments.</p>
+<div class="hero-content">
 
-    <div class="buttons">
+<h1>
+<i class="fa-solid fa-atom"></i>
+Virtual Physics Laboratory
+</h1>
 
-        <a href="/first-puc" class="btn">
-            1st PUC Physics
-        </a>
-
-        <a href="/second-puc" class="btn">
-            2nd PUC Physics
-        </a>
-
-    </div>
+<p>
+Explore Physics Through Interactive Virtual Experiments
+</p>
 
 </div>
+
+</header>
+
+<section class="class-section">
+
+<div class="class-card">
+
+<div class="class-image class8-bg">
+📘
+</div>
+
+<h2>Class 8</h2>
+
+<p>
+4 Interactive Experiments
+</p>
+
+<ul class="exp-list">
+<li>Reflection of Light</li>
+<li>Force & Pressure</li>
+<li>Friction</li>
+<li>Sound</li>
+</ul>
+
+<a href="/class8" class="explore-btn">
+Explore
+<i class="fa-solid fa-arrow-right"></i>
+</a>
+
+</div>
+
+<div class="class-card">
+
+<div class="class-image class9-bg">
+📗
+</div>
+
+<h2>Class 9</h2>
+
+<p>
+4 Interactive Experiments
+</p>
+
+<ul class="exp-list">
+<li>Motion</li>
+<li>Force & Laws</li>
+<li>Gravitation</li>
+<li>Work & Energy</li>
+</ul>
+
+<a href="/class9" class="explore-btn">
+Explore
+<i class="fa-solid fa-arrow-right"></i>
+</a>
+
+</div>
+
+<div class="class-card">
+
+<div class="class-image class10-bg">
+📕
+</div>
+
+<h2>Class 10</h2>
+
+<p>
+4 Interactive Experiments
+</p>
+
+<ul class="exp-list">
+<li>Electricity</li>
+<li>Reflection & Refraction</li>
+<li>Human Eye</li>
+<li>Magnetic Effects</li>
+</ul>
+
+<a href="/class10" class="explore-btn">
+Explore
+<i class="fa-solid fa-arrow-right"></i>
+</a>
+
+</div>
+
+</section>
+
+<section class="feature-section">
+
+<div class="feature-card">
+
+<i class="fa-solid fa-vial-circle-check"></i>
+
+<h3>Virtual Experiments</h3>
+
+<p>
+Perform experiments safely with interactive simulations.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<i class="fa-solid fa-chart-column"></i>
+
+<h3>Observation Tables</h3>
+
+<p>
+Record readings and understand every experiment clearly.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<i class="fa-solid fa-brain"></i>
+
+<h3>Interactive Quiz</h3>
+
+<p>
+Test your understanding after every experiment.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<i class="fa-solid fa-award"></i>
+
+<h3>Easy Learning</h3>
+
+<p>
+Simple explanations with attractive visualizations.
+</p>
+
+</div>
+
+</section>
+<footer class="footer">
+
+<p>
+© 2026 Virtual Physics Laboratory | Built for Interactive Learning
+</p>
+
+</footer>
+
+<script>
+
+// Floating Particles
+
+const particles = document.querySelector(".particles");
+
+for(let i=0;i<35;i++){
+
+const dot = document.createElement("span");
+
+dot.style.left = Math.random()*100 + "%";
+dot.style.top = Math.random()*100 + "%";
+
+dot.style.animationDelay = (Math.random()*8) + "s";
+dot.style.animationDuration = (6 + Math.random()*8) + "s";
+
+particles.appendChild(dot);
+
+}
+
+</script>
 
 </body>
 </html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Class 8 Physics</title>
+
+<link rel="stylesheet" href="/css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body class="physics-bg">
+
+<div class="particles"></div>
+
+<header class="hero">
+
+<h1 class="title">
+<i class="fa-solid fa-book-open"></i>
+NCERT Class 8 Physics
+</h1>
+
+<p class="subtitle">
+Choose an Interactive Experiment
+</p>
+
+</header>
+
+<section class="physics-container">
+
+<!-- Reflection -->
+
+<div class="class-card">
+
+<img src="/images/reflection.png"
+class="card-image"
+alt="Reflection">
+
+<h2>Reflection of Light</h2>
+
+<p>
+Learn the laws of reflection using a virtual plane mirror experiment.
+</p>
+
+<a href="/experiment?topic=reflection" class="start-btn">
+<i class="fa-solid fa-play"></i>
+Start Experiment
+</a>
+
+</div>
+
+<!-- Force -->
+
+<div class="class-card">
+
+<img src="/images/force.png"
+class="card-image"
+alt="Force">
+
+<h2>Force & Pressure</h2>
+
+<p>
+Understand force, pressure and their effects using animation.
+</p>
+
+<a href="/experiment?topic=force" class="start-btn">
+<i class="fa-solid fa-play"></i>
+Start Experiment
+</a>
+
+</div>
+
+<!-- Friction -->
+
+<div class="class-card">
+
+<img src="/images/friction.png"
+class="card-image"
+alt="Friction">
+
+<h2>Friction</h2>
+
+<p>
+Observe how friction changes on different surfaces.
+</p>
+
+<a href="/experiment?topic=friction" class="start-btn">
+<i class="fa-solid fa-play"></i>
+Start Experiment
+</a>
+
+</div>
+
+<!-- Sound -->
+
+<div class="class-card">
+
+<img src="/images/sound.png"
+class="card-image"
+alt="Sound">
+
+<h2>Sound</h2>
+
+<p>
+Explore vibrations and understand how sound is produced.
+</p>
+
+<a href="/experiment?topic=sound" class="start-btn">
+<i class="fa-solid fa-play"></i>
+Start Experiment
+</a>
+
+</div>
+
+</section>
+<footer class="footer">
+
+<p>
+© 2026 Virtual Physics Laboratory | Class 8 Physics
+</p>
+
+</footer>
+
+<script>
+
+// Floating particles
+
+const particles = document.querySelector(".particles");
+
+for(let i=0;i<30;i++){
+
+const dot = document.createElement("span");
+
+dot.style.left = Math.random()*100 + "%";
+dot.style.top = Math.random()*100 + "%";
+
+dot.style.animationDelay = Math.random()*8 + "s";
+dot.style.animationDuration = (6 + Math.random()*6) + "s";
+
+particles.appendChild(dot);
+
+}
+
+</script>
+
+</body>
+
+</html>

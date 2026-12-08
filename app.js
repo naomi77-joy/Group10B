@@ -13,20 +13,22 @@ app.get("/physics", (req, res) => {
     res.sendFile(path.join(__dirname, "views", "physics.html"));
 });
 
-// ADD THESE TWO ROUTES HERE 👇
-app.get("/first-puc", (req, res) => {
-    res.sendFile(path.join(__dirname, "views", "first-puc.html"));
+app.get("/class8", (req, res) => {
+    res.sendFile(path.join(__dirname, "views", "class8.html"));
 });
 
-app.get("/second-puc", (req, res) => {
-    res.sendFile(path.join(__dirname, "views", "second-puc.html"));
+app.get("/class9", (req, res) => {
+    res.sendFile(path.join(__dirname, "views", "class9.html"));
+});
+
+app.get("/class10", (req, res) => {
+    res.sendFile(path.join(__dirname, "views", "class10.html"));
 });
 
 app.get("/experiment", (req, res) => {
     res.sendFile(path.join(__dirname, "views", "experiment.html"));
 });
 
-// DO NOT ADD BELOW THIS
 app.listen(3000, () => {
     console.log("Server is running on port 3000");
 });

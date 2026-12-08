@@ -1,0 +1,223 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body.physics-page{
+    background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+    min-height:100vh;
+    color:white;
+    overflow-x:hidden;
+}
+
+.hero{
+    text-align:center;
+    padding:70px 20px 40px;
+    position:relative;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:15px;
+    font-weight:bold;
+}
+
+.hero p{
+    font-size:22px;
+    opacity:.9;
+}
+
+.particles{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    z-index:-1;
+}
+
+.particles span{
+    position:absolute;
+    width:12px;
+    height:12px;
+    background:rgba(255,255,255,.25);
+    border-radius:50%;
+    animation:floatParticle linear infinite;
+}
+
+@keyframes floatParticle{
+    from{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+    20%{
+        opacity:1;
+    }
+    to{
+        transform:translateY(-120px);
+        opacity:0;
+    }
+}
+
+.class-section{
+    width:90%;
+    max-width:1300px;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:35px;
+}
+
+.class-card{
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:30px;
+    text-align:center;
+    transition:.35s;
+    border:1px solid rgba(255,255,255,.2);
+}
+
+.class-card:hover{
+    transform:translateY(-10px) scale(1.02);
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+}
+
+.class-image{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:55px;
+    margin:0 auto 20px;
+    color:white;
+}
+.class8-bg{
+    background:linear-gradient(135deg,#3b82f6,#06b6d4);
+}
+
+.class9-bg{
+    background:linear-gradient(135deg,#10b981,#22c55e);
+}
+
+.class10-bg{
+    background:linear-gradient(135deg,#f59e0b,#ef4444);
+}
+
+.class-card h2{
+    font-size:30px;
+    margin-bottom:10px;
+}
+
+.class-card p{
+    color:#e5e7eb;
+    margin-bottom:18px;
+    font-size:17px;
+}
+
+.exp-list{
+    list-style:none;
+    margin:20px 0;
+    text-align:left;
+}
+
+.exp-list li{
+    padding:10px 0;
+    border-bottom:1px solid rgba(255,255,255,.15);
+    color:white;
+}
+
+.exp-list li::before{
+    content:"✔ ";
+    color:#22c55e;
+    font-weight:bold;
+}
+
+.explore-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 35px;
+    border-radius:12px;
+    background:#ffffff;
+    color:#2563eb;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.explore-btn:hover{
+    background:#2563eb;
+    color:white;
+    transform:scale(1.08);
+}
+
+.feature-section{
+    width:90%;
+    max-width:1300px;
+    margin:70px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.feature-card{
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(12px);
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    border:1px solid rgba(255,255,255,.15);
+    transition:.3s;
+}
+
+.feature-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 30px rgba(0,0,0,.25);
+}
+
+.feature-card i{
+    font-size:50px;
+    color:#38bdf8;
+    margin-bottom:18px;
+}
+
+.feature-card h3{
+    margin-bottom:12px;
+    font-size:24px;
+}
+
+.feature-card p{
+    color:#e5e7eb;
+    line-height:1.6;
+}
+
+.footer{
+    text-align:center;
+    padding:30px;
+    color:#dbeafe;
+    font-size:16px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:34px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.class-card{
+    padding:25px;
+}
+
+.class-image{
+    width:90px;
+    height:90px;
+    font-size:42px;
+}
+
+}

@@ -1,99 +1,293 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Virtual Physics Experiment</title>
 
-    <link rel="stylesheet" href="/css/style.css">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Virtual Physics Lab</title>
+
+<link rel="stylesheet" href="/css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
 </head>
 
 <body>
 
-<div class="container">
+<div class="hero">
 
-    <h1 id="title">Experiment Title</h1>
+<h1 id="title">
+Virtual Physics Experiment
+</h1>
 
-    <div class="card">
+<p>
+Interactive Virtual Science Laboratory
+</p>
 
-        <h2>🎯 Aim</h2>
-        <p id="aim"></p>
+</div>
 
-        <h2>📚 Theory</h2>
-        <p id="theory"></p>
+<div class="experiment-container">
 
-        <h2>🧪 Apparatus Required</h2>
-        <p id="apparatus"></p>
+<!-- IMAGE -->
 
-        <h2>📝 Procedure</h2>
-        <ol id="procedure"></ol>
+<div class="card">
 
-        <h2>📊 Observation</h2>
+<img
+id="experimentImage"
+src="/images/reflection.png"
+alt="Experiment Image"
+class="experiment-image">
 
-        <table class="table">
+</div>
 
-            <tr>
-                <th>Sl. No.</th>
-                <th>Observation</th>
-                <th>Reading</th>
-            </tr>
+<!-- AIM -->
 
-            <tr>
-                <td>1</td>
-                <td>Observation 1</td>
-                <td>_____</td>
-            </tr>
+<div class="card">
 
-            <tr>
-                <td>2</td>
-                <td>Observation 2</td>
-                <td>_____</td>
-            </tr>
+<h2>
+🎯 Aim
+</h2>
 
-            <tr>
-                <td>3</td>
-                <td>Observation 3</td>
-                <td>_____</td>
-            </tr>
+<p id="aim"></p>
 
-        </table>
+</div>
 
-        <h2>🧮 Formula</h2>
+<!-- THEORY -->
 
-        <p id="formula">
-            Formula will be displayed here.
-        </p>
+<div class="card">
 
-        <h2>✅ Result</h2>
+<h2>
+📖 Theory
+</h2>
 
-        <p id="result"></p>
+<p id="theory"></p>
 
-        <h2>⚠ Precautions</h2>
+</div>
 
-        <ul id="precautions">
-            <li>Take readings carefully.</li>
-            <li>Avoid parallax error.</li>
-            <li>Use clean apparatus.</li>
-            <li>Record observations correctly.</li>
-        </ul>
+<!-- APPARATUS -->
 
-        <br>
+<div class="card">
 
-        <button class="btn" onclick="startExperiment()">
-            ▶ Start Virtual Experiment
-        </button>
+<h2>
+🧪 Apparatus Required
+</h2>
 
-        <br><br>
+<p id="apparatus"></p>
 
-        <a href="/physics" class="btn">
-            ⬅ Back to Physics
-        </a>
+</div>
 
-    </div>
+<!-- PROCEDURE -->
+
+<div class="card">
+
+<h2>
+📝 Procedure
+</h2>
+
+<ol id="procedure">
+
+</ol>
+
+</div>
+
+<!-- OBSERVATION -->
+
+<div class="card">
+
+<h2>
+📊 Observation Table
+</h2>
+
+<table>
+
+<tr>
+
+<th>Trial</th>
+
+<th>Observation</th>
+
+<th>Reading</th>
+
+</tr>
+
+<tr>
+
+<td>1</td>
+
+<td>Initial</td>
+
+<td><input type="text"></td>
+
+</tr>
+
+<tr>
+
+<td>2</td>
+
+<td>Middle</td>
+
+<td><input type="text"></td>
+
+</tr>
+
+<tr>
+
+<td>3</td>
+
+<td>Final</td>
+
+<td><input type="text"></td>
+
+</tr>
+
+</table>
+
+</div>
+
+<!-- FORMULA -->
+
+<div class="card">
+
+<h2>
+🧮 Formula
+</h2>
+
+<p id="formula"></p>
+
+</div>
+
+<!-- RESULT -->
+
+<div class="card">
+
+<h2>
+✅ Result
+</h2>
+
+<p id="result"></p>
+
+</div>
+<!-- PRECAUTIONS -->
+
+<div class="card">
+
+<h2>
+⚠ Precautions
+</h2>
+
+<ul>
+
+<li>Take readings carefully.</li>
+
+<li>Keep the apparatus clean.</li>
+
+<li>Avoid parallax error.</li>
+
+<li>Record all observations correctly.</li>
+
+</ul>
+
+</div>
+
+<!-- VIRTUAL SIMULATION -->
+
+<div class="card">
+
+<h2>
+🎮 Virtual Simulation
+</h2>
+
+<canvas
+id="simulationCanvas"
+width="700"
+height="300">
+</canvas>
+
+<br><br>
+
+<input
+type="range"
+id="slider"
+min="0"
+max="100"
+value="0"
+style="width:100%;">
+
+<br><br>
+
+<h3 id="reading">
+Reading : 0
+</h3>
+
+<div class="progress">
+
+<div
+id="progressBar"
+class="progress-bar">
+</div>
+
+</div>
+
+<br>
+
+<button
+class="btn"
+onclick="startExperiment()">
+
+▶ Start Experiment
+
+</button>
+
+<button
+class="btn"
+onclick="resetExperiment()">
+
+🔄 Reset
+
+</button>
+
+</div>
+
+<!-- QUIZ -->
+
+<div class="card">
+
+<h2>
+🧠 Quick Quiz
+</h2>
+
+<h3 id="quizQuestion"></h3>
+
+<div id="quizOptions"></div>
+
+<br>
+
+<p id="quizResult"></p>
+
+</div>
+
+<!-- BACK BUTTON -->
+
+<div style="text-align:center;margin-top:40px;">
+
+<a href="/physics" class="btn">
+
+⬅ Back to Physics
+
+</a>
+
+</div>
 
 </div>
 
 <script src="/js/script.js"></script>
 
 </body>
+
 </html>

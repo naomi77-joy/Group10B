@@ -1,162 +1,295 @@
-/* ---------- BODY ---------- */
+/* ===========================
+   CLASS PAGES
+=========================== */
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, Helvetica, sans-serif;
-}
-
-body{
-    background:#eef2f7;
-}
-
-/* ---------- CONTAINER ---------- */
-
-.container{
-    width:90%;
-    max-width:1000px;
-    margin:40px auto;
-}
-
-/* ---------- CARD ---------- */
-
-.card{
-    background:#fff;
-    padding:40px;
+.card-image{
+    width:100%;
+    height:220px;
+    object-fit:cover;
     border-radius:15px;
-    box-shadow:0 8px 20px rgba(0,0,0,.15);
-}
-
-/* ---------- HEADINGS ---------- */
-
-h1{
-    text-align:center;
-    color:#1e3a8a;
-    margin-bottom:35px;
-    font-size:42px;
-}
-
-h2{
-    color:#2563eb;
-    margin-top:30px;
     margin-bottom:15px;
 }
 
-/* ---------- PARAGRAPH ---------- */
-
-p{
-    line-height:1.8;
-    color:#333;
-    font-size:18px;
+.physics-container{
+    width:90%;
+    max-width:1300px;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
 }
 
-/* ---------- BUTTONS ---------- */
+.class-card{
+    background:#ffffff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+    padding:20px;
+    transition:.35s;
+    text-align:center;
+}
 
-.buttons{
-    display:flex;
-    flex-direction:column;
-    gap:18px;
-    margin-top:30px;
+.class-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 35px rgba(0,0,0,.25);
+}
+
+.class-card h2{
+    margin:15px 0;
+    color:#0f172a;
+    font-size:28px;
+}
+
+.class-card p{
+    color:#555;
+    line-height:1.6;
+    min-height:70px;
+}
+
+.start-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 28px;
+    background:#2563eb;
+    color:#fff;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.start-btn:hover{
+    background:#1d4ed8;
+    transform:scale(1.05);
+}
+
+.start-btn i{
+    margin-right:8px;
+}
+/* ===========================
+   HERO
+=========================== */
+
+.physics-bg{
+    min-height:100vh;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+    overflow-x:hidden;
+    position:relative;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px 30px;
+}
+
+.title{
+    color:#fff;
+    font-size:48px;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.subtitle{
+    color:#dbeafe;
+    font-size:20px;
+}
+
+/* ===========================
+   PARTICLES
+=========================== */
+
+.particles{
+    position:fixed;
+    inset:0;
+    z-index:-1;
+    overflow:hidden;
+}
+
+.particles span{
+    position:absolute;
+    width:10px;
+    height:10px;
+    border-radius:50%;
+    background:rgba(255,255,255,.25);
+    animation:floatParticle linear infinite;
+}
+
+@keyframes floatParticle{
+
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+
+20%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-120px);
+opacity:0;
+}
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+.footer{
+    text-align:center;
+    color:#fff;
+    padding:30px 20px;
+    margin-top:40px;
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.title{
+font-size:34px;
+}
+
+.subtitle{
+font-size:17px;
+}
+
+.physics-container{
+grid-template-columns:1fr;
+}
+
+.card-image{
+height:180px;
+}
+
+.class-card{
+padding:18px;
+}
+
+.start-btn{
+width:100%;
+}
+
+}
+/* ==========================================
+   EXPERIMENT PAGE
+========================================== */
+
+.experiment-container{
+    width:95%;
+    max-width:1400px;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+
+.card{
+    background:#fff;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.card h2{
+    color:#1e3a8a;
+    margin-bottom:15px;
+}
+
+.experiment-image{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th,
+table td{
+    border:1px solid #ddd;
+    padding:10px;
+    text-align:center;
+}
+
+input[type="text"]{
+    width:90%;
+    padding:8px;
+}
+
+canvas{
+    width:100%;
+    height:320px;
+    border:2px solid #2563eb;
+    border-radius:15px;
+    background:#eef4ff;
+}
+
+.progress{
+    width:100%;
+    height:18px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:15px;
+}
+
+.progress-bar{
+    width:0%;
+    height:100%;
+    background:linear-gradient(90deg,#22c55e,#16a34a);
+    transition:.3s;
 }
 
 .btn{
-    display:block;
-    text-decoration:none;
-    text-align:center;
+    display:inline-block;
+    padding:12px 25px;
+    margin:10px 5px;
     background:#2563eb;
-    color:white;
-    padding:15px;
-    border-radius:10px;
-    font-size:18px;
-    transition:.3s;
+    color:#fff;
+    text-decoration:none;
     border:none;
+    border-radius:10px;
     cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
 }
 
 .btn:hover{
     background:#1d4ed8;
-    transform:scale(1.03);
+    transform:scale(1.05);
 }
 
-/* ---------- PROCEDURE ---------- */
-
-ol{
-    margin-left:30px;
-    margin-top:10px;
+#quizOptions{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
 }
 
-ol li{
-    margin-bottom:12px;
-    font-size:18px;
-    line-height:1.7;
-}
-
-/* ---------- PRECAUTIONS ---------- */
-
-ul{
-    margin-left:30px;
-    margin-top:10px;
-}
-
-ul li{
-    margin-bottom:10px;
-    font-size:18px;
-}
-
-/* ---------- TABLE ---------- */
-
-.table{
-    width:100%;
-    border-collapse:collapse;
-    margin-top:20px;
-}
-
-.table th{
+.quiz-option{
+    padding:12px;
+    border:none;
+    border-radius:10px;
     background:#2563eb;
     color:white;
-    padding:12px;
-    border:1px solid #ddd;
+    cursor:pointer;
+    transition:.3s;
 }
 
-.table td{
-    border:1px solid #ddd;
-    padding:12px;
-    text-align:center;
+.quiz-option:hover{
+    background:#1d4ed8;
 }
 
-/* ---------- BUTTON SPACING ---------- */
+@media(max-width:900px){
 
-button{
-    margin-top:25px;
-}
-
-a.btn{
-    margin-top:15px;
-}
-
-/* ---------- MOBILE ---------- */
-
-@media(max-width:768px){
-
-.container{
-    width:95%;
-}
-
-.card{
-    padding:20px;
-}
-
-h1{
-    font-size:30px;
-}
-
-h2{
-    font-size:24px;
-}
-
-.btn{
-    font-size:16px;
+.experiment-container{
+grid-template-columns:1fr;
 }
 
 }
