@@ -230,7 +230,7 @@
     camera.lookAt(0, 0.8, 0);
 
     const renderer = new THREE.WebGLRenderer({ antialias: true });
-    renderer.setSize(sceneBox.clientWidth, 340);
+    renderer.setSize(sceneBox.clientWidth || 500, 340);
     sceneBox.appendChild(renderer.domElement);
 
     const ambient = new THREE.AmbientLight(0xffffff, 0.8);
@@ -294,6 +294,9 @@
       document.getElementById("labSafety").textContent = activeExp.safety;
       obsText.textContent = "Click 'Start Experiment' to run the 3D simulation.";
       labWorkspace.classList.add("active");
+      renderer.setSize(sceneBox.clientWidth, 340);
+camera.aspect = sceneBox.clientWidth / 340;
+camera.updateProjectionMatrix();
       labWorkspace.scrollIntoView({ behavior: "smooth" });
     }
 
