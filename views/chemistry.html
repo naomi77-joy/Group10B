@@ -294,8 +294,9 @@
       document.getElementById("labSafety").textContent = activeExp.safety;
       obsText.textContent = "Click 'Start Experiment' to run the 3D simulation.";
       labWorkspace.classList.add("active");
-      renderer.setSize(sceneBox.clientWidth, 340);
-camera.aspect = sceneBox.clientWidth / 340;
+      const width = sceneBox.clientWidth || 500;
+renderer.setSize(width, 340);
+camera.aspect = width / 340;
 camera.updateProjectionMatrix();
       labWorkspace.scrollIntoView({ behavior: "smooth" });
     }
