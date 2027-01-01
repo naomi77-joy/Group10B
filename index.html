@@ -1,14 +1,210 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f5faf7" />
-    <meta name="description" content="Explore Biology by doing with a free, interactive virtual laboratory for Classes 8, 9 and 10." />
-    <title>Virtual Biology Laboratory</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Lab</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f7ff;
+            color: #183153;
+        }
+
+        header {
+            background: #063970;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            font-size: 27px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            color: #063970;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .hero img {
+            width: 85%;
+            max-width: 850px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 18px;
+        }
+
+        .labs {
+            padding: 35px 8%;
+            text-align: center;
+        }
+
+        .labs h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            width: 280px;
+            padding: 30px 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #0002;
+        }
+
+        .card .emoji {
+            font-size: 55px;
+        }
+
+        .card h3 {
+            margin: 15px 0;
+            font-size: 24px;
+        }
+
+        .card p {
+            margin-bottom: 22px;
+            color: #555;
+        }
+
+        .card a {
+            display: inline-block;
+            background: #0875d1;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 7px;
+            text-decoration: none;
+        }
+
+        .card a:hover {
+            background: #063970;
+        }
+
+        .subject {
+            margin: 35px 8%;
+            padding: 35px;
+            background: white;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        footer {
+            background: #063970;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>🔬 Virtual Lab</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#labs">Labs</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Welcome to Virtual Lab</h1>
+    <p>Explore Science, Perform Experiments and Learn Online!</p>
+
+    <img
+      src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=1200"
+      alt="Modern science laboratory">
+</section>
+
+<section class="labs" id="labs">
+    <h2>Explore Our Laboratories</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="emoji">🧬</div>
+            <h3>Biology Lab</h3>
+            <p>Explore living organisms and discover the world of biology.</p>
+            <a href="#biology">Get Started</a>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🧪</div>
+            <h3>Chemistry Lab</h3>
+            <p>Learn chemical reactions and explore chemistry experiments.</p>
+            <a href="#chemistry">Get Started</a>
+        </div>
+
+        <div class="card">
+            <div class="emoji">⚡</div>
+            <h3>Physics Lab</h3>
+            <p>Discover motion, electricity and scientific principles.</p>
+            <a href="#physics">Get Started</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="subject" id="biology">
+    <h2>🧬 Biology Laboratory</h2>
+    <p>Welcome to the Biology Lab. Explore biology experiments here.</p>
+</section>
+
+<section class="subject" id="chemistry">
+    <h2>🧪 Chemistry Laboratory</h2>
+    <p>Welcome to the Chemistry Lab. Explore chemistry experiments here.</p>
+</section>
+
+<section class="subject" id="physics">
+    <h2>⚡ Physics Laboratory</h2>
+    <p>Welcome to the Physics Lab. Explore physics experiments here.</p>
+</section>
+
+<section class="subject" id="about">
+    <h2>About Virtual Lab</h2>
+    <p>Virtual Lab is an online learning platform for science experiments.</p>
+</section>
+
+<footer>
+    <p>© 2026 Virtual Lab | All Rights Reserved</p>
+</footer>
+
+</body>
 </html>
+
