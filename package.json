@@ -1,24 +1,17 @@
 {
-  "name": "group10b",
+  "name": "virtual-biology-lab",
+  "private": true,
   "version": "1.0.0",
-  "description": "Community Project",
-  "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/naomi77-joy/Group10B.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/naomi77-joy/Group10B/issues"
-  },
-  "homepage": "https://github.com/naomi77-joy/Group10B#readme",
   "dependencies": {
-    "express": "^5.3.0"
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.3"
   }
 }
