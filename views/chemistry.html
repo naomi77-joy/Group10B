@@ -346,6 +346,7 @@
       alert("Classes: 8 (6 exps), 9 (7 exps), 10 (9 exps) — Total: 22 Chemistry Experiments.");
     });
 
+
     function animate() {
       requestAnimationFrame(animate);
       if (running && activeExp) {
@@ -366,6 +367,7 @@
         }
       }
       renderer.render(scene, camera);
+      requestAnimationFrame(animate);
     }
 
     renderGrid();
